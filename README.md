@@ -11,7 +11,7 @@ gate) to `$MAKEFUN_OUTPUT_DIR/entry.txt`, falling back to
 `/output/entry.txt`.
 
 The ritual toasts the year's near-misses, then finishes one tiny
-thing. No randomness, no network, no dependencies.
+thing. No randomness, no network, no dependencies. The line lands because it turns almost into a reason to finish something small today.
 
 ## Run it
 
